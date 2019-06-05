@@ -1,0 +1,1 @@
+VRDE stands for Virtual Research Data Environment. It is a secure environment housed at Rice University for storing sensitive data and providing a space for researchers to perform their analysis securely.
